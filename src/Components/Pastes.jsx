@@ -25,7 +25,7 @@ const Pastes = () => {
 
   
   return (
-    <div className="min-h-screen bg-gray-950 text-white flex flex-col items-center p-4 sm:p-5">
+    <div className="min-h-screen bg-gray-900 text-white flex flex-col items-center p-4 sm:p-5">
         {/* Search Input */}
         <input
           type="search"

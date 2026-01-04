@@ -67,7 +67,7 @@ const Home = () => {
 
                     <button
                         onClick={() => createPaste()}
-                        className="bg-blue-600 hover:bg-blue-700 px-4 py-3 rounded-md transition w-full sm:w-fit text-center"
+                        className="bg-blue-600 hover:bg-yellow-700 px-4 py-3 rounded-md transition w-full sm:w-fit text-center"
                     >
                         {pasteId ? "Update Paste" : "Create Paste"}
                     </button>
